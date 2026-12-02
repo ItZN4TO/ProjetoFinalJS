@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-jogo">
+    <header class="barra-topo">
+        <div class="info-sessao">
+            <span>Usuário logado: <strong id="usuarioLogado"></strong></span>
+        </div>
+
+        <div class="controles-superiores">
+            <label for="dificuldade">Dificuldade:</label>
+            <select id="dificuldade">
+                <option value="facil">Fácil (90s)</option>
+                <option value="medio">Médio (60s)</option>
+                <option value="dificil">Difícil (35s)</option>
+            </select>
+
+            <span class="badge-tempo">Tempo: <strong id="timer">01:30</strong></span>
+
+            <button type="button" id="btnPlay" class="btn-verde">Play</button>
+            <button type="button" id="btnPause" class="btn-amarelo">Pause</button>
+            <button type="button" id="btnStop" class="btn-vermelho">Stop</button>
+            <button type="button" id="btnSair" class="btn-cinza">Sair</button>
+        </div>
+    </header>
+
+    <main class="area-jogo">
+        <section id="boxJogadores" class="cartao-jogadores">
+            <h2>Jogadores?</h2>
+            <div class="campos-jogadores">
+                <input type="text" id="jogador1" placeholder="Jogador 1" value="Jogador 1">
+                <span class="divisor-x">X</span>
+                <input type="text" id="jogador2" placeholder="Jogador 2" value="Jogador 2">
+            </div>
+            <button type="button" id="btnIniciarPartida" class="btn-laranja btn-bloco">Jogar</button>
+        </section>
+
+        <section id="areaTabuleiro" class="escondido">
+            <div class="faixa-jogadores">
+                <div class="card-jogador">Jogador 1: <strong id="nomeJ1">Jogador 1</strong></div>
+                <div class="card-vez">Vez do jogador: <strong id="vezJogador">-</strong></div>
+                <div class="card-jogador">Jogador 2: <strong id="nomeJ2">Jogador 2</strong></div>
+            </div>
+
+            <p id="statusPartida" class="status-partida">Clique em Play para iniciar o cronômetro.</p>
+
+            <div id="tabuleiro" class="tabuleiro-velha">
+                <button type="button" class="celula" data-indice="0"></button>
+                <button type="button" class="celula" data-indice="1"></button>
+                <button type="button" class="celula" data-indice="2"></button>
+                <button type="button" class="celula" data-indice="3"></button>
+                <button type="button" class="celula" data-indice="4"></button>
+                <button type="button" class="celula" data-indice="5"></button>
+                <button type="button" class="celula" data-indice="6"></button>
+                <button type="button" class="celula" data-indice="7"></button>
+                <button type="button" class="celula" data-indice="8"></button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/jogo.js"></script>
+</body>
+</html>

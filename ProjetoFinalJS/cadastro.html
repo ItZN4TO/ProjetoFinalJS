@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Jogo da Velha</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="tela-centralizada">
+    <main class="cartao-auth">
+        <div class="logo-box">
+            <div class="icone-velha">#</div>
+            <h1>Cadastro</h1>
+        </div>
+
+        <form id="formCadastro">
+            <div class="grupo-campo">
+                <label for="nomeUsuario">Nome do usuário</label>
+                <input type="text" id="nomeUsuario" placeholder="Digite o nome do usuário">
+            </div>
+
+            <div class="grupo-campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Digite uma senha">
+            </div>
+
+            <div class="grupo-campo">
+                <label for="confirmarSenha">Confirmar senha</label>
+                <input type="password" id="confirmarSenha" placeholder="Confirme a senha">
+            </div>
+
+            <button type="submit" class="btn-laranja btn-bloco">Cadastrar</button>
+        </form>
+
+        <p class="rodape-link">
+            Já é cadastrado? <a href="index.html">Clique aqui!</a>
+        </p>
+    </main>
+
+    <script src="js/cadastro.js"></script>
+</body>
+</html>
