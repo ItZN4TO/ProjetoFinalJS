@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: black;
+    color: black;
+    min-height: 100vh;
+}
+
+h1 {
+    color: orange;
+    background-color: black;
+    border: 2px solid white;
+    outline: 2px solid yellow;
+    text-shadow: 1px 1px red;
+}
+
+.tela-centralizada {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cartao-auth,
+.cartao-jogadores {
+    background-color: white;
+    width: 100%;
+    max-width: 390px;
+    padding: 28px 26px;
+    border-radius: 14px;
+    border: 2px solid orange;
+    box-shadow: 0 0 28px orange;
+}
+
+.logo-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.icone-velha {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 10px auto;
+    border-radius: 10px;
+    background-color: black;
+    color: orange;
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid orange;
+}
+
+.logo-box h1,
+.cartao-jogadores h2 {
+    text-align: center;
+    font-size: 22px;
+}
+
+.subtitulo {
+    margin-top: 4px;
+    font-size: 14px;
+    color: gray;
+}
+
+.grupo-campo {
+    margin-bottom: 14px;
+}
+
+.grupo-campo label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.grupo-campo input,
+.campos-jogadores input {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-bottom: 2px solid gray;
+    font-size: 15px;
+    color: black;
+    background-color: white;
+}
+
+.grupo-campo input:focus,
+.campos-jogadores input:focus {
+    outline: none;
+    border-bottom-color: orange;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+
+button:hover {
+    filter: brightness(1.08);
+}
+
+.btn-bloco {
+    width: 100%;
+    margin-top: 10px;
+    padding: 11px;
+    font-size: 15px;
+}
+
+.btn-laranja {
+    background-color: orange;
+}
+
+.btn-verde {
+    background-color: green;
+}
+
+.btn-amarelo {
+    background-color: goldenrod;
+}
+
+.btn-vermelho {
+    background-color: red;
+}
+
+.btn-cinza {
+    background-color: gray;
+}
+
+.rodape-link {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 13px;
+    color: black;
+}
+
+.rodape-link a {
+    color: orange;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.rodape-link a:hover {
+    text-decoration: underline;
+}
+
+.barra-topo {
+    background-color: black;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 2px solid orange;
+}
+
+.info-sessao {
+    font-size: 14px;
+    color: white;
+}
+
+.info-sessao strong {
+    color: orange;
+}
+
+.controles-superiores {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.controles-superiores select {
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: 1px solid orange;
+    background-color: black;
+    color: white;
+    font-size: 13px;
+}
+
+.badge-tempo {
+    background-color: black;
+    padding: 7px 12px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+.badge-tempo strong {
+    color: orange;
+}
+
+.area-jogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+.campos-jogadores {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0 10px 0;
+}
+
+.divisor-x {
+    font-weight: bold;
+    font-size: 18px;
+    color: orange;
+}
+
+.escondido {
+    display: none;
+}
+
+#areaTabuleiro {
+    width: 100%;
+    max-width: 560px;
+}
+
+.faixa-jogadores {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    background-color: orange;
+    color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.card-jogador,
+.card-vez {
+    padding: 10px 8px;
+}
+
+.card-vez {
+    background-color: white;
+    color: black;
+    border-left: 2px solid orange;
+    border-right: 2px solid orange;
+}
+
+.status-partida {
+    text-align: center;
+    color: white;
+    margin: 14px 0;
+    font-size: 15px;
+    min-height: 22px;
+}
+
+.tabuleiro-velha {
+    width: 318px;
+    height: 318px;
+    margin: 0 auto;
+    background-color: white;
+    border: 6px solid gray;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    overflow: hidden;
+}
+
+.celula {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    border-radius: 0;
+    font-size: 46px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.celula:hover {
+    background-color: bisque;
+}
+
+.celula.marca-x {
+    color: orange;
+}
+
+.celula.marca-o {
+    color: blue;
+}
